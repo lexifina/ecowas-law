@@ -58,7 +58,7 @@ e. Air Transport nes 1. Harmonisation and simplification of airport formalities.
 
 2. Study of cooperation between Air Transport Companies of ECOWAS Member States and the possibility of establishing an ECOWAS Air Company.
 
-f. Multi-modal Transport Establishment of a Regional Institute of Transport
+f. Multimodal Transport Establishment of a Regional Institute of Transport
 
 B. LONG-TERM PROGRAMME
 
