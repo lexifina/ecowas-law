@@ -90,7 +90,7 @@ SECTION ! — THE AUTHORITY
 
 . The Authority may also hold extraordinary sessions on defence matters where circumstances so require;
 
-. The Authority shall decide on the expe-diency of military action and entrust its execution to the Force Commander of the Allied Forces of the Community (AAFC);
+. The Authority shall decide on the expediency of military action and entrust its execution to the Force Commander of the Allied Forces of the Community (AAFC);
 
 . Decisions taken by the Authority shall be immediately enforceable on Member States.
 
