@@ -124,7 +124,9 @@ Relations between Member States, Non -Member States, Regional Organisations and 
 
 CHAPTER XXII
 
-General and Final Provisions (Articles 86 - 93) 40
+General and Final Provisions (Articles 86 - 93) 37
+
+40
 
 41
 
@@ -288,7 +290,7 @@ the promotion of the establishment of joint production enterprises; the establis
 
 i) the liberalisation of trade by the abolition, among Member States, of customs duties levied on imports and exports, and the abolition, among Member States, of non-tariff barriers in order to establish a free trade area at the Community level;
 
-ii) the adoption of a common external tariff and a common trade policy vis-avis third countries;
+ii) the adoption of a common external tariff and a common trade policy vis-a-vis third countries;
 
 iii) | the removal, between Member States, of obstacles to the free movement of persons, goods, services and capital, and to the right of residence and establishment;
 
