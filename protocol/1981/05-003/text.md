@@ -26,7 +26,7 @@ FIRMLY RESOLVE to safeguard and consolidate the independence and the sovereignty
 
 CONSCIOUS of the fact that external defence of their states depends entirely on each sovereign state, and that such a defence will be more effective with the coordination and pooling together of the means of mutual assistance provided by respective Member States within the framework of this Protocol;
 
-DESIROUS of maintaining the ties of friend-ship existing amongst Member States and of strengthening their cooperation in all fields on the basis of equality, mutual interests and respects;
+DESIROUS of maintaining the ties of friendship existing amongst Member States and of strengthening their cooperation in all fields on the basis of equality, mutual interests and respects;
 
 HAVE AGREED as follows:
 
