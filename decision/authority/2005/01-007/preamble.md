@@ -22,7 +22,7 @@ Mindful that the Authority of ECOWAS Heads of State and Government by decision A
 
 Mindful that the WAPP Project is classified 'as a NEPAD "flagship project";
 
-Considering that in response to the request of the. ECOWAS Secretariat, the USAID funded consultants to perform a multi-faceted study of the ECOWAS Member States in order to: (i) re-assess the generation and transmission investment requirements over the period 2004-20~~; (ii) analyse th·e operational stability of exIstIng and proposed interconnected national power systems; and (iii) update the !mplementation strategy for WAPP priority interconnection line projects;
+Considering that in response to the request of the. ECOWAS Secretariat, the USAID funded consultants to perform a multifaceted study of the ECOWAS Member States in order to: (i) re-assess the generation and transmission investment requirements over the period 2004-20~~; (ii) analyse th·e operational stability of exIstIng and proposed interconnected national power systems; and (iii) update the !mplementation strategy for WAPP priority interconnection line projects;
 
 Noting that the WAPP Technical and Institutional working group has validated a Revised ECOWAS Generation and Transmission Master Plan on the basis of studies performed by the consultant; reducing the collective vulnerability of the · member states to such power shortages;
 
