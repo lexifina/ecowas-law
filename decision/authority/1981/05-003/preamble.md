@@ -1,0 +1,9 @@
+# A/DEC.3/5/81: opening text
+
+A/DEC 3/5/81 DECISION OF THE AUTHORITY OF HEADS OF STATE AND GOVERNMENT OF THE ECONOMIC COMMUNITY OF WEST AFRI-CAN STATES RELATING TO THE ENERGY PRO-GRAMME
+
+THE AUTHORITY OF HEADS OF STATE AND GOVERNMENT
+
+MINDFUL of Article 5 of the Treaty of ECOWAS establishing the Authority of Heads of State and Government and defining its composition and functions:
+
+DECIDES
