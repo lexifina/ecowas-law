@@ -24,6 +24,8 @@ ARTICLE 1
 
 The Headquarters Agreement between the Kingdom of Belgium and the Economic Community of West African States annexed to this Regulation is hereby approved.
 
+ARTICLE 2
+
 The Executive Secretary is hereby authorised to sign the Headquarters Agreement "referred" to in Article 1 above. "
 
 ARTICLE 3
@@ -107,6 +109,8 @@ The Office, its properties, its incomes and other goods shall be exempt from all
 No exemption from direct taxes shall be granted for incomes of the ECOWAS which originate from an industrial or commercial activity exercised by the ECOWAS or by the Office or by one of its members for the ECOWAS or the Office or a member of the ECOWAS.
 
 Vot47 ECOWM Official Joumal
+
+Article 8
 
 When the Office makes substantial purchases of movable-or immovable goods or has substantial services performed that are strictly necessary for the exercising of its official activities and where the price includes indirect taxes or VAT, appropriate measures shall be taken whenever possible with a view to the remission or reimbursement of the amount of these taxes.
 
@@ -196,6 +200,8 @@ Without prejudice to the obligations arising for Belgium from the treaties conce
 
 The Minister for Finance of the Belgian Government shall determine the limits and conditions under which this Article applies.
 
+Article 20
+
 Belgium shall not be bound to extend to its own nationals or to permanent residents the advantages, privileges and immunities granted under this Agreement, except for those provided for in Article 17.1 a) and 17.2 of this Agreement.
 
 Article 21
@@ -273,6 +279,8 @@ ECOWAS OfftclaJ Joumal
 CHAPTER IV
 
 FINAL PROVISIONS
+
+Article 31
 
 Both parties shall notify each other of the completion of the internal procedures required for the entry into force of this Agreement.
 
