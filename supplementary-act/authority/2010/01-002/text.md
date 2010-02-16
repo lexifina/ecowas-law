@@ -116,7 +116,7 @@ Without prejudice to the other obligations regarding disclosure provided for und
 
 1) first name and sumame, in the case of a natural person, and the corporate name, in the case of a legal entity;
 
-2) The full geographical address where the natural personfiegal entity is established, the email address, as well as the telephone number of the business;
+2) The full geographical address where the natural personfiegal entity is established, the e-mail address, as well as the telephone number of the business;
 
 3) If the natural person/legal entity is subject to formalities for registering businesses or a national registry of businesses and association, such registration number, its corporate capital, and the address of its/his corporate headquarters, 4) Whether natural personfegal entity is subject to value added tax, the corresponding tax identification number,
 
