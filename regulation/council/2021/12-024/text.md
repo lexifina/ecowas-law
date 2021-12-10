@@ -174,7 +174,7 @@ b.
 
 In the course of an investigation, the Authority may summon any person to appear before it to give evidence.
 
-The summons shall be signed by the Executive Director or his representative and sent by fax, post, email or any other means, and shall bear the Authority's seal. It shall mention the date of appearance of the person summoned and the possibility of being assisted by counsel.
+The summons shall be signed by the Executive Director or his representative and sent by fax, post, e-mail or any other means, and shall bear the Authority's seal. It shall mention the date of appearance of the person summoned and the possibility of being assisted by counsel.
 
 b.
 
