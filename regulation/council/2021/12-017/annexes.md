@@ -12,9 +12,9 @@ This category focuses on:
 
 • Name or company name, registration N° in the Trade Register
 
-• Address of the registered office, with postal office box, Telephone N°, Fax, Email and website
+• Address of the registered office, with postal office box, Telephone N°, Fax, E-mail and website
 
-• Address of production sites (production units and possibly that of subsidiaries and branches), with post office box, Telephone N°, Fax, Email and website.
+• Address of production sites (production units and possibly that of subsidiaries and branches), with post office box, Telephone N°, Fax, E-mail and website.
 
 1.2 Sector of activity and branch based on the International Standard Industrial Classification of all Economic Activities (ISIC)
 
@@ -64,7 +64,7 @@ Tray of 12 cans of 800kg
 
 The products are packaged in metal cans. Cartons and paper pallets are used for the outer packaging as well as plastic rolls.
 
-The following Information are printed on the packages « Manufactured by APAPA S.A », the « Net Weight» and contacts of the producing company (full address with website, Email ... ).
+The following Information are printed on the packages « Manufactured by APAPA S.A », the « Net Weight» and contacts of the producing company (full address with website, E-mail ... ).
 
 NB. : - The company is requested to fill only one of the form 3.5, 3.6 or 3.7 based on the criteria preferred to determine the origin.
 
@@ -230,7 +230,7 @@ ANNEX 3: APPROVED EXPORTER'S (AE) APPLICATION FOR INVOICE DELARATION OF ORIGIN
 
 Name, first name and registered office
 
-Trade registration number address email
+Trade registration number address e-mail
 
 Telephone
 
