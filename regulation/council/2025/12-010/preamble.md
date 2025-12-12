@@ -1,0 +1,13 @@
+# C/REG.10/12/25: opening text
+
+REGULATION C/REG.10/12/25 APPROVING THE WORK PROGRAMME OF THE WATER RESOURCES INTEGRATED MANAGEMENT CENTRE FOR THE 2026 FINANCIAL YEAR
+
+THE COUNCIL OF MINISTERS,
+
+MINDFUL of Articles 10, 11 and 12 of the ECOWAS Treaty as amended, establishing the Council of Ministers, and defining its composition and functions.
+
+HAVING CONSIDERED the Work Programme of the Water Resources Coordination Centre for the 2025 Financial Year recommended by the 38” Meeting of the Administrative and Finance Committee which was held in Abuja from 2" to 8" December 2025.
+
+UPON THE OPINION of the ECOWAS Parliament at its Second Ordinary Session held in Abuja on 1* to 13” December 2025.
+
+ENACTS
