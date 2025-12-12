@@ -136,7 +136,7 @@ ARTICLE 5: NOTICE OF ARBITRATION AND COMPUTATION OF TIME
 
 1. If an address has been designated by a party specifically for this purpose or authorized by the Arbitration Tribunal, any notice shall be delivered to that party at that address, and if so delivered shall be deemed to have been received.
 
-Delivery by electronic means such as facsimile or email may only be made to an address so designated or authorized.
+Delivery by electronic means such as facsimile or e-mail may only be made to an address so designated or authorized.
 
 2. In the absence of such designation or authorization, a notice is:
 
