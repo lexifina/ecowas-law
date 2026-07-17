@@ -576,7 +576,7 @@ b. one or more factors specific to the physical, physiological, genetic, mental,
 
 “Electronic message”: Any information generated, sent, received or stored by electronic, including, but not limited to, electronic data interchange (EDI) and electronic mailing;
 
-“Electronic mail or Email”: Any text, voice, sound or image message sent over a public electronic communications network, which can be stored in the network, in a network server for example, or in the terminal equipment of the recipient, until it is collected by the latter;
+“Electronic mail or E-mail”: Any text, voice, sound or image message sent over a public electronic communications network, which can be stored in the network, in a network server for example, or in the terminal equipment of the recipient, until it is collected by the latter;
 
 “Electronic data interchange (EDI)”: Any electronic transfer of information from one electronic system to another using an agreed standard to structure the information;
 
@@ -1992,7 +1992,7 @@ Article 88 Verification by the national regulatory authority
 
 a. the agreement referred to in Article 86 of this Directive complies with the applicable legal and regulatory texts, in particular those provisions relating to access, interconnection, infrastructure sharing and access to alternative infrastructure, including the rules set out in the terms of reference of operators;
 
-b. the provisions of the agreement contain no discriminatory measures liable to advantage or disadvantage one of the parties vis-avis other operators. For this purpose, the agreement shall be compared with other agreements involving at least one of the parties.
+b. the provisions of the agreement contain no discriminatory measures liable to advantage or disadvantage one of the parties vis-a-vis other operators. For this purpose, the agreement shall be compared with other agreements involving at least one of the parties.
 
 2. Where the national regulatory authority has not formulated a request for modification within six (06) months as from receipt of the agreement, requests for modification shall cover only those amendments aimed at guaranteeing that each party receives no worse treatment in terms of non-discrimination as compared to those offered in more recent agreements by the other party.
 
@@ -3688,7 +3688,7 @@ National regulatory authorities shall take appropriate measures to ensure that, 
 
 In any event, the practice of sending electronic mail for purposes of direct marketing or telephone canvassing operations disguising or concealing the identity of the sender on whose
 
-129 C/DIR.1/7/26 behalf the communication is made, or without indicating or providing a valid email address to which the recipient may send a request that such communications cease, shall be prohibited.
+129 C/DIR.1/7/26 behalf the communication is made, or without indicating or providing a valid e-mail address to which the recipient may send a request that such communications cease, shall be prohibited.
 
 Paragraphs 1 and 3 of this article shall apply to users who are natural persons.
 
@@ -4486,7 +4486,7 @@ The main characteristics of the goods or services, to the extent appropriate to 
 
 The identity of the operator, such as its trade name;
 
-The geographical address at which the operator is established and the operator’s telephone number, fax number and email address, where available, to enable the consumer to contact the trader quickly and communicate with him efficiently and, where applicable, the geographical address and identity of the operator on whose behalf he is acting;
+The geographical address at which the operator is established and the operator’s telephone number, fax number and e-mail address, where available, to enable the consumer to contact the trader quickly and communicate with him efficiently and, where applicable, the geographical address and identity of the operator on whose behalf he is acting;
 
 If different from the address provided in accordance with point (c), the geographical address of the place of business of the operator, and, where applicable, that of the operator on whose behalf he is acting, where the consumer can address any complaints;
 
@@ -4684,7 +4684,7 @@ Annex 5 Minimum set of services for broadband internet access service within uni
 
 This Annex contains the minimum set of services that the adequate broadband internet access service shall be capable of supporting, in accordance with paragraph 8 of Article 152 of this Directive. This list is not exhaustive and may be completed by each Member State.
 
-1. Email;
+1. E-mail;
 
 2. Search engines enabling search and finding of all type of information;
 
