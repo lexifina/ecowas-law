@@ -184,6 +184,8 @@ ARTICLE 8: CHARGES FOR COMMUNITY DATA ROAMING SERVICES
 
 7 C/REG.3/7/26
 
+3
+
 The maximum retail charge set out in paragraph 1 of this article and the maximum wholesale charge set out in paragraph 2 of this article shall apply without prejudice to the ability of a Member State, acting through its competent National Regulatory Authority, to agree bilaterally on lower or otherwise adapted maxima, subject to the conditions set out in Articles 6(6) and 7(5) of this Regulation.
 
 ARTICLE 9: COMMUNITY ROAMING VOICE MESSAGE
@@ -192,7 +194,7 @@ Receiving and listening to a voice message, while roaming, shall be free of char
 
 CHAPTER IV—TRANSPARENCY IN THE SUPPLY OF ECOWAS ROAMING SERVICES ARTICLE 10: GENERAL TRANSPARENCY RULES FOR ECOWAS ROAMING SERVICES 1,
 
-When the roaming customer enters a Member State other than that of the domestic provider, the latter shall deliver automatically, immediately and at no cost, by an SMS, email or a pop-up window on the mobile device, basic personalised information on the roamingtariff, VAT included, applied once the customer makes or receives calls or SMS, or uses data services in the Member States visited.
+When the roaming customer enters a Member State other than that of the domestic provider, the latter shall deliver automatically, immediately and at no cost, by an SMS, e-mail or a pop-up window on the mobile device, basic personalised information on the roamingtariff, VAT included, applied once the customer makes or receives calls or SMS, or uses data services in the Member States visited.
 
 The basic personalised pricing information shall include charges, in the currency of the home bill provided by the customer’s domestic provider, to which the roaming customer within ECOWAS may be subject, for:
 
