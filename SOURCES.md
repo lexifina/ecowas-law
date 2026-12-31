@@ -9,6 +9,6 @@
 | How the text was read | Acts |
 | --- | ---: |
 | text recognition (Tesseract 5.4) of the published scan | 164 |
-| text layer of the published PDF | 89 |
+| text layer of the published PDF | 90 |
 
 Each commit's `Source:` is the publisher's address for the act.
